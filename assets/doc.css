@@ -366,3 +366,8 @@ dialog.lightbox::backdrop { background: rgba(10, 11, 14, .82); }
 .md.print-probe table { font-size: 9pt; }
 .md.print-probe :is(th, td) { padding: 4pt 6pt; white-space: normal; overflow-wrap: break-word; }
 .md.print-probe :is(th, td) a { overflow-wrap: anywhere; }
+
+/* 이미지·도표 확대의 키보드 포커스 표시. */
+@media screen {
+  .md :is(img, .mermaid)[tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+}
