@@ -69,7 +69,12 @@
       "how": "`Ship`이 `FixedUpdate`에서 좌우 지점마다 잠긴 깊이에 비례한 부력과 수직 속도 반대 방향의 감쇠력을 더해 각 지점에 따로 가합니다.",
       "why": "각도로 힘을 보정한 두 지점 방식은 잠긴 정도를 반영하지 못해, 지점마다 잠긴 깊이로 힘을 계산하고 따로 가해 생기는 토크로 기운 배가 스스로 균형을 되찾게 했습니다.",
       "section": "4.2 잠긴 깊이와 속도를 이용한 부력 계산",
-      "image": null
+      "image": {
+        "src": "images/buoyancy_points.png",
+        "w": 1800,
+        "h": 900,
+        "caption": "카누 프리팹의 부력 지점과 Ship 컴포넌트 값으로 그린 그림: 더 깊이 잠긴 쪽이 더 큰 부력을 받음"
+      }
     },
     {
       "title": "세 개의 갑판 지점으로 침수 판정하기",
@@ -649,6 +654,37 @@
             "kind": "table",
             "n": 1,
             "fp": "단계|방식|결과"
+          }
+        ]
+      },
+      {
+        "key": "buoy-points",
+        "chapter": "buoy",
+        "layout": "visual",
+        "tab": "구조",
+        "title": {
+          "text": "4.2 잠긴 깊이와 속도를 이용한 부력 계산",
+          "verbatim": true
+        },
+        "lead": {
+          "text": "`Ship`은 `FixedUpdate`에서 좌우 부력 지점에 각각 힘을 가합니다.",
+          "verbatim": true
+        },
+        "sectionPath": [
+          "4. 선박의 부력과 침수: 물리 현상을 실패 조건으로 만들기",
+          "4.2 잠긴 깊이와 속도를 이용한 부력 계산"
+        ],
+        "points": [],
+        "visuals": [
+          {
+            "kind": "image",
+            "src": "images/buoyancy_points.png",
+            "w": 1800,
+            "h": 900,
+            "caption": {
+              "text": "카누 프리팹의 부력 지점과 Ship 컴포넌트 값으로 그린 그림: 더 깊이 잠긴 쪽이 더 큰 부력을 받음",
+              "verbatim": true
+            }
           }
         ]
       },
