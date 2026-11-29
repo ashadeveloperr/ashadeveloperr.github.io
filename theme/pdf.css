@@ -11,6 +11,7 @@
    점검·처리 대상(이 페이지에 맞춘 선택자 — /portfolio-make-pdf가 처음 쓸 때 페이지를 읽고 채움. 결과 PDF 모양은 바꾸지 않음):
      page-root 내용을 담은 맨 바깥 요소 · caption 같은 크기로 묶을 캡션 · backdrop 흐린 배경 묶음(비우면 흐림 필터가 걸린 그림을 스스로 찾음)
      check-single-line 한 줄이어야 할 글(제목·칩 외) · check-table-cell/-box 정보 표 값 칸/표 · check-cover-image/-feature-image 대표·기능 그림 */
+/* site-base: https://ashadeveloperr.github.io/ */
 /* layout-px: 688 */
 /* keep-readable: off */
 /* ratio-limit: off */
@@ -35,4 +36,7 @@
   .flist h3 { margin-top: 2px; } .fr-a .pill { padding: 2pt 8pt; }
   /* 기술 스택: 1쪽 끝에서 잘려 2쪽으로 이어지던 것 → 2쪽에서 한꺼번에 시작 */
   #stack { break-before: page; margin-top: 0; }
+  /* 프로젝트 링크 주소: 이름 아래에 주소 — 이름 옆 좁은 칸에서 공개 주소가 단어 중간에 꺾이던 것(첫 쪽 연락처는 그대로 나란히) */
+  [id^="p-"] .purls { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+  [id^="p-"] .purls dd + dt { margin-top: 4pt; }
 }
