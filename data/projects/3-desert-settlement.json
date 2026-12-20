@@ -168,7 +168,7 @@
     }
   ],
   "retro": {
-    "section": "8. 개발 결과와 회고",
+    "section": "9. 개발 결과와 회고",
     "achieved": [
       "약 2주 동안 정착지 건설과 운영부터 경매와 다음 정착지로 이어지는 MVP 구현",
       "플레이테스트에서 정착지를 매각하고 다시 도전하는 구조와 복잡한 시스템을 알아 가는 재미가 좋은 점으로 꼽힘",
@@ -196,9 +196,9 @@
       },
       {
         "key": "ai-work",
-        "title": "AI 협업 개발",
+        "title": "개발 구조와 검증 환경",
         "sectionPath": [
-          "2. AI 협업 개발"
+          "2. 개발 구조와 검증 환경"
         ]
       },
       {
@@ -234,6 +234,13 @@
         "title": "경매와 캠페인: 후반에도 긴장감을 유지하는 구조",
         "sectionPath": [
           "7. 경매와 캠페인: 후반에도 긴장감을 유지하는 구조"
+        ]
+      },
+      {
+        "key": "ai",
+        "title": "AI와 협업한 방식",
+        "sectionPath": [
+          "8. AI와 협업한 방식"
         ]
       }
     ],
@@ -356,46 +363,18 @@
         ]
       },
       {
-        "key": "ai-collab",
-        "chapter": "ai-work",
-        "layout": "overview",
-        "tab": "개요",
-        "title": {
-          "text": "2.1 개발자와 AI의 역할",
-          "verbatim": true
-        },
-        "lead": null,
-        "sectionPath": [
-          "2. AI 협업 개발",
-          "2.1 개발자와 AI의 역할"
-        ],
-        "points": [
-          {
-            "label": "",
-            "text": "개발자는 기획·규칙 결정·플레이테스트·결과 검토를, AI는 구현과 세부 설계 시안을 담당합니다.",
-            "verbatim": false
-          },
-          {
-            "label": "",
-            "text": "채택안과 근거·대안·코드 위치를 결정 기록에 남겨 판단을 추적합니다.",
-            "verbatim": false
-          }
-        ],
-        "visuals": []
-      },
-      {
         "key": "arch",
         "chapter": "ai-work",
         "layout": "visual",
         "tab": "구조",
         "title": {
-          "text": "2.2 Unity를 실행하지 않고도 게임 규칙을 검증하기",
+          "text": "2.1 Unity를 실행하지 않고도 게임 규칙을 검증하기",
           "verbatim": true
         },
         "lead": null,
         "sectionPath": [
-          "2. AI 협업 개발",
-          "2.2 Unity를 실행하지 않고도 게임 규칙을 검증하기"
+          "2. 개발 구조와 검증 환경",
+          "2.1 Unity를 실행하지 않고도 게임 규칙을 검증하기"
         ],
         "points": [
           {
@@ -423,13 +402,13 @@
         "layout": "visual",
         "tab": "검증",
         "title": {
-          "text": "2.3 서로 다른 세 가지 검증 수단",
+          "text": "2.2 서로 다른 세 가지 검증 수단",
           "verbatim": true
         },
         "lead": null,
         "sectionPath": [
-          "2. AI 협업 개발",
-          "2.3 서로 다른 세 가지 검증 수단"
+          "2. 개발 구조와 검증 환경",
+          "2.2 서로 다른 세 가지 검증 수단"
         ],
         "points": [
           {
@@ -458,29 +437,6 @@
               "text": "시뮬레이터의 회귀 검사와 무작위 수로망 검증 결과",
               "verbatim": true
             }
-          }
-        ]
-      },
-      {
-        "key": "verify-review",
-        "chapter": "ai-work",
-        "layout": "full",
-        "tab": "선택",
-        "title": {
-          "text": "2.4 코드와 테스트의 유지보수성",
-          "verbatim": true
-        },
-        "lead": null,
-        "sectionPath": [
-          "2. AI 협업 개발",
-          "2.4 코드와 테스트의 유지보수성"
-        ],
-        "points": [],
-        "visuals": [
-          {
-            "kind": "table",
-            "n": 1,
-            "fp": "검토한 문제|변경한 방식"
           }
         ]
       },
@@ -896,6 +852,57 @@
               "text": "채택한 B안으로 숙련 봇 캠페인 20개를 측정한 결과",
               "verbatim": true
             }
+          }
+        ]
+      },
+      {
+        "key": "ai-collab",
+        "chapter": "ai",
+        "layout": "overview",
+        "tab": "개요",
+        "title": {
+          "text": "8.1 개발자와 AI의 역할",
+          "verbatim": true
+        },
+        "lead": null,
+        "sectionPath": [
+          "8. AI와 협업한 방식",
+          "8.1 개발자와 AI의 역할"
+        ],
+        "points": [
+          {
+            "label": "",
+            "text": "개발자는 기획·규칙 결정·플레이테스트·결과 검토를, AI는 구현과 세부 설계 시안을 담당합니다.",
+            "verbatim": false
+          },
+          {
+            "label": "",
+            "text": "채택안과 근거·대안·코드 위치를 결정 기록에 남겨 판단을 추적합니다.",
+            "verbatim": false
+          }
+        ],
+        "visuals": []
+      },
+      {
+        "key": "verify-review",
+        "chapter": "ai",
+        "layout": "full",
+        "tab": "선택",
+        "title": {
+          "text": "8.2 코드와 테스트의 유지보수성",
+          "verbatim": true
+        },
+        "lead": null,
+        "sectionPath": [
+          "8. AI와 협업한 방식",
+          "8.2 코드와 테스트의 유지보수성"
+        ],
+        "points": [],
+        "visuals": [
+          {
+            "kind": "table",
+            "n": 1,
+            "fp": "검토한 문제|변경한 방식"
           }
         ]
       }
